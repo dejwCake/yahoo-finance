@@ -26,7 +26,7 @@ class YahooFinanceServiceProvider extends ServiceProvider
                     'base_uri' => $config->get('yahoo-finance.apiUrl'),
                     'timeout' => $config->get('yahoo-finance.timeout'),
                     'headers' => [
-                        'X-API-KEY' => $config->get('yahoo-finance.apiKey'),
+                        'X-API-KEY' => (string) $config->get('yahoo-finance.apiKey'),
                     ],
                 ]);
 

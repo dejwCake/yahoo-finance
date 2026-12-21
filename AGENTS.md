@@ -41,11 +41,11 @@ docker compose run --rm php-qa composer normalize
 ```
 
 A change is done when phpcs, phpstan, phpmd and the test suite are green. CI runs the tests on
-every supported PHP version (8.2–8.5).
+every supported PHP version (8.2–8.6).
 
 ## Code conventions
 
-- PHP `^8.2`, Laravel 10–12 (`illuminate/*`). Code must run on **8.2**: no typed class constants
+- PHP `^8.2`, Laravel 10–13 (`illuminate/*`), Guzzle 7–8. Code must run on **8.2**: no typed class constants
   (8.3), no `json_validate()`, nothing newer — PHPCS Compatibility checks from 8.2 up. Every file
   starts with `declare(strict_types=1);`.
 - **No Facades** — inject contracts through the constructor.
@@ -67,7 +67,7 @@ every supported PHP version (8.2–8.5).
 
 ## Testing conventions
 
-- Plain PHPUnit (`^11.5 || ^12.0`), no Testbench. Test namespaces mirror `src/`.
+- Plain PHPUnit (`^11.5 || ^12.0 || ^13.0`), no Testbench. Test namespaces mirror `src/`.
 - `tests/Unit/` — endpoints, request models, response factories, each in isolation.
   `tests/Functional/YahooFinanceClientTest.php` — the client end to end over a mocked PSR-18
   client returning recorded JSON bodies. No real API calls.
