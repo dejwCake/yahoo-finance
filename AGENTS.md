@@ -45,9 +45,9 @@ every supported PHP version (8.2–8.6).
 
 ## Code conventions
 
-- PHP `^8.2`, Laravel 10–13 (`illuminate/*`), Guzzle 7–8. Code must run on **8.2**: no typed class constants
-  (8.3), no `json_validate()`, nothing newer — PHPCS Compatibility checks from 8.2 up. Every file
-  starts with `declare(strict_types=1);`.
+- PHP `^8.2`, Laravel 10–13 (`illuminate/*`), Guzzle 7–8. Code must run on **8.2**: no typed
+  class constants (8.3), no `json_validate()`, nothing newer — PHPCS Compatibility checks from 8.2
+  up. Every file starts with `declare(strict_types=1);`.
 - **No Facades** — inject contracts through the constructor.
 - **No helpers**, with these exceptions: `trans()` / `__()` are allowed everywhere; `app()` only
   where DI is genuinely hard to provide. (`env()` belongs in `config/` only.)
